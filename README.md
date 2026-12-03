@@ -86,7 +86,7 @@ Passos:
 ## 💻 Projeto 2 — Painel de Dev
 
 **Peças:** a base + Wi-Fi 2.4 GHz.
-**Código:** [`painel_dev/painel_dev.ino`](painel_dev/painel_dev.ino) + [`secrets.example.h`](painel_dev/secrets.example.h) · [detalhes](painel_dev/README.md)
+**Código:** [`painel_dev/painel_dev.ino`](painel_dev/painel_dev.ino) + [`secrets.example.h`](painel_dev/secrets-example) · [detalhes](painel_dev/README.md)
 
 Passos:
 1. Ligue o OLED.
